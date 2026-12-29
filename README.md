@@ -64,6 +64,7 @@ Current implementation boundaries found in the repository:
 The README's 2026-10-30 commit records the submission ID, Team #126, Startup Track, and a submitted timestamp. The older SUBMISSION_CHECKLIST.md was last updated on 2026-10-28 and records the earlier pre-submission state as “NOT SUBMITTED”; it is a historical snapshot, not a later correction. The public submission URL has not been independently verified in this 2026-12-29 review because the portal page was not accessible to the public web reader. Current judging, acceptance, prize, or finalist status is not claimed.
 
 - Submission ID recorded in repository: f86f8d68-330f-4aee-8318-5e30c153f31e
+- Submission URL recorded in repository: https://cerebralvalley.ai/e/meta-ai-developer-hackathon/hackathon/f86f8d68-330f-4aee-8318-5e30c153f31e (not independently accessible in the 2026-12-29 review).
 - YouTube documentary: https://youtu.be/BvJYe5-Hevo
 - Repository: https://github.com/mdmahadyhasanruju-byte/alive-bangladesh-coordinator-meta-ai
 
