@@ -27,3 +27,37 @@ These are saved inventory artifacts, not live filesystem checks of D: and do not
 ## Evidence needed to upgrade these claims
 
 Attach or identify AUD-001–AUD-007, record paths and timestamps, inspect Git metadata read-only, and document the search roots and exclusions behind `NOT_FOUND`. Keep source presence, canonical authority, staging, and public-live status separate.
+
+## Focused GitHub and deployment verification — 2026-12-29
+
+This section records a later, focused source and hosting inspection. It does not rewrite the earlier D:/E: inventory scope or treat repository presence as production readiness.
+
+### Source now located
+
+- Public repository: `mdmahadyhasanruju-byte/alive-bangladesh-coordinator-meta-ai`.
+- Default branch: `master`.
+- HEAD at review: `809cb5c79ef85ec6cb4dc7006b049507b617938a`, dated 2026-10-30.
+- The current repository includes the coordinator prototype, synthetic fixtures/tests, README, API handlers, prototype dashboard/assessment pages, and documentation.
+- GitHub reports the HEAD commit as unsigned / unverified.
+
+The earlier AUD-007 “NOT_FOUND” note remains valid only as the historical conclusion of its supplied D:/E: inventory scope. It does not describe this later-identified GitHub repository.
+
+### Hosting status
+
+Vercel read-only inspection on 2026-12-29 returned project `alive-bangladesh-coordinator-meta-ai` (`prj_ecOx9edWwlRyJGw24zf0yOqbpWbI`) with `live=false`.
+
+- The latest production-target deployment is `dpl_JBMz1YyUcDa9yrRbCi4j2bhq2Nr1`, created 2026-10-30 and state `CANCELED`; its source metadata points to the current master commit.
+- An earlier deployment, `dpl_4ot3wnGyzXScdn4iGxbPfEU25pVP`, was READY on 2026-10-28 from commit `aa71e1a0a9e446cbabb43ca923dbd179dd87e362`. It is flagged as a rollback candidate and must not be treated as the current master deployment.
+- The Vercel project domain list contains generated Vercel hostnames only. A lookup for `alive.meuus.org` returned “Project Domain not found”.
+- The cancelled deployment links to Vercel's verified-commits documentation; GitHub also reports the triggering commit unsigned. The API did not return a precise cancellation reason.
+- No fresh route-by-route browser test was possible. Current production availability is not established.
+
+### Prototype evidence boundary
+
+- docs/TEST_EVIDENCE.md records 11/11 deterministic tests on synthetic fixtures only; it reports no live Meta API request in that test run.
+- docs/LIVE_E2E_TEST.md records three synthetic, text-only visits in one browser tab on 2026-10-26. Tab-scoped sessionStorage is not durable storage.
+- The review API has no server-side reviewer authentication; a caller-supplied reviewer label is not a verified identity.
+- The assessment and AI-guide surfaces are prototype/synthetic and do not establish diagnosis, validated measurement, personalized AI, or automated decisions.
+- No real participant data, real field outcome, government authorization, national coverage, or official service is evidenced by this repository review.
+
+See [docs/CURRENT_STATUS_2026-12-29.md](CURRENT_STATUS_2026-12-29.md) for the full dated record and verification limits.
