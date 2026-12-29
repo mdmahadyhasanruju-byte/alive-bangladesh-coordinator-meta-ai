@@ -116,3 +116,17 @@ Not supported:
 ## 7. Read-only scope
 
 The 2026-12-29 review inspected GitHub source, repository documentation, Vercel project metadata, deployment records, domain records, and public URLs. It did not alter code runtime, deployment, hosting, domain, DNS, environment variables, secrets, Supabase resources, participant data, or external accounts. No email or external contact was sent.
+
+
+## 8. Public pitch-page content that remains unresolved
+
+The `/pitch` page renders `src/app/pitch/v2-markup.ts`. That file identifies itself as generated from `Alive-Bangladesh-V2-Professional.html`; the named HTML source is not present in the current Git tree. The generated markup still contains dated promotion language, including “Live App”, “Production”, “Ready to Submit”, “34 Pages Built Live”, and “verified by field, owned by community”. The same page includes a nearby note that the traceability and hallucination figures are from synthetic fixtures only, but the stronger hero and availability labels remain ambiguous against the current Vercel status.
+
+This review did **not** edit the generated markup by hand. Repository AGENTS.md says the generated file should not be edited directly; the original HTML source needs to be recovered or the generator/source workflow deliberately reconstructed first. Until then:
+- Treat those pitch-page availability and “verified by field” statements as historical promotional copy, not current production or field-validation evidence.
+- Do not use the pitch-page “Live App” link or status badges as current deployment proof.
+- Any future copy correction must preserve the original documentary and evidence record while explicitly distinguishing prototype evidence from real-world field validation.
+
+## 9. Additional repository governance note
+
+The current root listing did not include a LICENSE file. Public repository visibility does not by itself grant broad reuse rights; select and add a license only after a separate decision and approval.
