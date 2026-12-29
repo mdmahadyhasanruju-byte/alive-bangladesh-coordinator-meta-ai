@@ -49,7 +49,7 @@ Team: mdmahadyhasanruju-5639s-projects
 
 The latest deployment API response links to Vercel's verified-commits documentation, and GitHub marks the source commit unsigned. The exact cancellation reason was not returned by the deployment API; do not overstate it as independently confirmed.
 
-The project domain list contains generated Vercel hostnames only. A read-only lookup for alive.meuus.org returned Project Domain not found. No custom domain for alive.meuus.org was verified in this review.
+The project domain list contains generated Vercel hostnames only. A read-only lookup for alive.meuus.org returned Project Domain not found. No custom domain for alive.meuus.org was verified in this review. The connected meUus.org Cloudflare Worker architecture observation on 2026-12-29 listed only meUus.org and www.meuus.org as custom domains; it did not show alive.meuus.org. A GitHub code search of the meUus.org source for alivebangladesh returned no results. The old plan to publish an aLive subdomain/redirect is therefore not shown as configured in the inspected current source/hosting records. This is not a complete DNS audit across every provider.
 
 The historical READY deployment and October 28 HTTP checks do not establish that current master is serving, that the old alias is still publicly accessible, or that current routes and user flows work. The public web reader could not open the old alias during this review. No fresh full-route browser test was completed.
 
